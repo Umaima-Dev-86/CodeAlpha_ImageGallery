@@ -1,2 +1,3 @@
 # CodeAlpha_ImageGallery
 An interactive image gallery designed with HTML, CSS, and JavaScript featuring responsive layout and hover effects.
+This repository showcases an interactive Image Gallery application, developed as a core requirement for the CodeAlpha Frontend Development Internship. The primary objective of this task was to create a responsive and visually appealing gallery using HTML and CSS layouts. Key features included in this project are smooth hover effects, CSS transitions, and a JavaScript-driven navigation system that enables users to browse images effortlessly. This project highlights my ability to implement front-end design principles and interactive components in a real-world development environment.
